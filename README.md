@@ -1,4 +1,4 @@
-# Átomo ocular
+# 15%
 
 Cortometraje generativo de 1 minuto 32 segundos hecho con miles de ojos dibujados en tiempo real. La animación se dibuja en un `<canvas>` de HTML y la música se sintetiza con Web Audio. No usa imágenes, videos ni archivos de audio.
 

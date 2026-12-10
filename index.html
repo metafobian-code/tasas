@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Átomo ocular</title>
-<meta name="claude:search" content="Átomo ocular: cortometraje animado de unos noventa segundos hecho con miles de ojos dibujados en líneas blancas sobre negro. Emoticonos de colores con alas vuelan hacia un túnel infinito de ojos con un átomo al fondo, la cámara entra en la pupila del ojo central y emerge en un girasol de ojos que se pliega en una esfera. Se reproduce en el navegador con controles de pausa, capítulos y pantalla completa; arte generativo de estilo cine experimental.">
+<title>15%</title>
+<meta name="claude:search" content="15%: cortometraje animado de unos noventa segundos hecho con miles de ojos dibujados en líneas blancas sobre negro. Emoticonos de colores con alas vuelan hacia un túnel infinito de ojos con un átomo al fondo, la cámara entra en la pupila del ojo central y emerge en un girasol de ojos que se pliega en una esfera. Se reproduce en el navegador con controles de pausa, capítulos y pantalla completa; arte generativo de estilo cine experimental.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,400&display=swap" rel="stylesheet">
@@ -26,7 +26,7 @@ html,body{margin:0;height:100%;background:var(--bg);color:var(--ink);font:15px/1
 #cv{position:absolute;inset:0;width:100%;height:100%;display:block}
 body.render #stage{height:100%}body.render #bar{display:none}
 </style>
-<div id="stage"><canvas id="cv" aria-label="Cortometraje animado: Átomo ocular"></canvas></div>
+<div id="stage"><canvas id="cv" aria-label="Cortometraje animado: 15%"></canvas></div>
 <style>
 #bar{height:64px;display:flex;align-items:center;gap:8px;padding:0 12px;background:#08080a;border-top:1px solid var(--line)}
 #bar button{height:44px;min-width:44px;padding:0 14px;border-radius:8px;border:1px solid #2c2c31;background:#141417;color:var(--ink);font:inherit;cursor:pointer;white-space:nowrap}
@@ -197,7 +197,7 @@ function render(){
   if(T<5){const ta=sm(.6,1.8,T)*(1-sm(3.6,4.6,T)),fsz=Math.round(clamp(W*.065,30,68));
     eye(cx,cy-fsz*1.5,22,0,sm(1.1,2,T),ta,.6,false,RED);
     ctx.save();ctx.globalAlpha=ta;ctx.fillStyle=LINE;ctx.textAlign='center';ctx.textBaseline='middle';
-    ctx.font=serif(fsz,false);ctx.fillText('Átomo ocular',cx,cy);
+    ctx.font=serif(fsz,false);ctx.fillText('15%',cx,cy);
     ctx.globalAlpha=ta*.7;ctx.font=serif(Math.round(fsz*.36),true);ctx.fillText('un cortometraje',cx,cy+fsz*.95);ctx.restore();}
   if(flash>0){ctx.save();ctx.globalAlpha=flash;ctx.fillStyle=RED;ctx.fillRect(0,0,W,H);ctx.restore();}
   post(bar);
@@ -207,7 +207,7 @@ function render(){
   if(black>0){ctx.save();ctx.globalAlpha=Math.min(1,black);ctx.fillStyle='#000';ctx.fillRect(0,0,W,H);ctx.restore();}
   if(T>=87){const fa=sm(87,88.4,T),fsz=Math.round(clamp(W*.07,32,72));
     ctx.save();ctx.globalAlpha=fa;ctx.fillStyle=LINE;ctx.textAlign='center';ctx.textBaseline='middle';ctx.font=serif(fsz,true);ctx.fillText('Fin',cx,cy-fsz*.2);
-    ctx.globalAlpha=fa*.6*sm(88.2,89.4,T);ctx.font=serif(Math.round(fsz*.34),false);ctx.fillText('Átomo ocular',cx,cy+fsz*.75);ctx.restore();}
+    ctx.globalAlpha=fa*.6*sm(88.2,89.4,T);ctx.font=serif(Math.round(fsz*.34),false);ctx.fillText('15%',cx,cy+fsz*.75);ctx.restore();}
 }
 
 let ac=null,M=null,DL=null,drF,drG,padO=[],padG,padF,padP,nzG,nzF,subG,schedT=0,audioOn=false;
